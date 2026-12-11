@@ -1,0 +1,4 @@
+Correct answers: 8 of 10
+Wrongly declined: 1 of 10
+Out-of-scope correctly declined: 5 of 5
+Hallucination rate: 1/15 = 6.7%
