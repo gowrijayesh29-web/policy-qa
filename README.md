@@ -1,4 +1,5 @@
 # Policy and Contract Q&A
+Live demo link: https://policy-app-fxvye3vayvdytd2iqkhen2.streamlit.app/
 
 A citation-grounded RAG app. Upload a PDF and ask questions. Answers come only from
 the document, with a page number and quoted passage, or "Not found in document".
