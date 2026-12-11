@@ -54,7 +54,7 @@ for question, result in st.session_state.history:
     with st.chat_message("assistant"):
         show(result)
 
-question = st.chat_input("Ask about this document")
+question = st.chat_input("Ask about this document", max_chars=500)
 if question:
     if not api_key:
         st.error("Enter your Groq API key in the sidebar.")
